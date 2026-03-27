@@ -1,0 +1,22 @@
+Assignment:(09/02/2026)*
+*Assignment Name* : Internet Explorer
+*Description* : Draw and explain the client-server architecture and trace what happens when you open a website.
+
+
+ Explanation
+Client–Server architecture is a network model in which clients request services and servers provide them. A client is a device or application such as a web browser (Chrome, Edge, Internet Explorer) used by the user to access websites. A server is a powerful computer that stores websites, applications, and data. The client sends a request through the internet, and the server processes the request and sends back a response. This model allows many clients to access services from a central server efficiently.
+What Happens When You Open a Website:
+1.	The user enters a website URL (for example: www.example.com) in the browser.
+2.	The browser sends a DNS request to find the IP address of the website.
+3.	The DNS server returns the IP address of the web server.
+4.	The browser sends an HTTP/HTTPS request to the web server.
+5.	The web server receives the request and processes it.
+6.	The server sends back the HTML, CSS, and JavaScript files of the website.
+7.	The browser receives the files and renders the webpage on the screen for the user.
+Outcome
+This process shows how client devices communicate with servers over the internet to access web pages and online services. Understanding client–server architecture helps in learning how websites, web applications, and internet communication work.
+
+
+
+
+

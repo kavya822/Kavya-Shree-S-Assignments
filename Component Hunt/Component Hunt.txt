@@ -1,0 +1,99 @@
+
+ignment (05/03/2026)*
+
+*Assignment Name* : Component Hunt
+*Description* : Break a popular website into components and sketch the structure.
+
+1. Identified Components
+🔹 Header Component
+Logo
+
+Search Bar
+
+Location Selector
+
+Sign In / Account
+
+Cart Icon
+
+🔹 Navigation Bar
+Categories (Electronics, Fashion, etc.)
+
+Menu links
+
+Offers section
+
+🔹 Banner / Hero Section
+Promotional images
+
+1.	Sliding carousel
+
+🔹 Product Section
+Product Card
+
+Image
+
+Title
+
+Price
+
+Rating
+
+2.	Product Grid
+
+🔹 Sidebar (Optional)
+Filters (price, category, rating)
+
+🔹 Footer
+Links (About, Careers, Help)
+
+Social media
+
+Copyright
+
+
+3.	Component Structure
+
+App
+│
+├── Header
+│   ├── Logo
+│   ├── SearchBar
+│   ├── Account
+│   └── Cart
+│
+├── Navbar
+│   └── MenuItems
+│
+├── HeroSection
+│   └── BannerSlider
+│
+├── ProductSection
+│   ├── ProductCard
+│   ├── ProductCard
+│   └── ProductCard
+│
+├── Sidebar
+│   └── Filters
+│
+└── Footer
+    ├── Links
+    └── Info
+
+
+
+4.	Sketch
+
+--------------------------------------------------
+| Header (Logo | Search | Account | Cart)        |
+--------------------------------------------------
+| Navbar (Categories / Menu)                     |
+--------------------------------------------------
+| Hero Section (Banner / Carousel)              |
+--------------------------------------------------
+| Sidebar | Product Grid (Product Cards)        |
+|         | [Item] [Item] [Item]                |
+|         | [Item] [Item] [Item]                |
+--------------------------------------------------
+| Footer (Links / Info)                         |
+--------------------------------------------------
