@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Interactive Form</title>
+
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f2f2f2;
+      }
+
+      .container {
+        width: 350px;
+        margin: 100px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px gray;
+      }
+
+      input {
+        width: 100%;
+        padding: 8px;
+        margin: 10px 0;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        background: green;
+        color: white;
+        border: none;
+      }
+
+      .error {
+        color: red;
+      }
+
+      .success {
+        color: green;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Registration Form</h2>
+
+      <form id="myForm">
+        <label>Name</label>
+        <input type="text" id="name" />
+
+        <label>Email</label>
+        <input type="text" id="email" />
+
+        <label>Password</label>
+        <input type="password" id="password" />
+
+        <button type="submit">Submit</button>
+
+        <p id="message"></p>
+      </form>
+    </div>
+
+    <script>
+      document
+        .getElementById("myForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          let name = document.getElementById("name").value;
+          let email = document.getElementById("email").value;
+          let password = document.getElementById("password").value;
+
+          let message = document.getElementById("message");
+
+          if (name == "" || email == "" || password == "") {
+            message.innerHTML = "Please fill all fields";
+            message.className = "error";
+          } else if (!email.includes("@")) {
+            message.innerHTML = "Enter valid email";
+            message.className = "error";
+          } else if (password.length < 6) {
+            message.innerHTML = "Password must be at least 6 characters";
+            message.className = "error";
+          } else {
+            message.innerHTML = "Form submitted successfully!";
+            message.className = "success";
+          }
+        });
+    </script>
+  </body>
+</html>

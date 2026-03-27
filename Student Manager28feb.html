@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Student Manager</title>
+  </head>
+
+  <body>
+    <h2>Student Manager</h2>
+
+    <script>
+      // Array of student objects
+      let students = [
+        { name: "Rahul", marks: [80, 75, 90] },
+        { name: "Anita", marks: [70, 85, 88] },
+        { name: "Kiran", marks: [60, 72, 68] },
+      ];
+
+      // Function to calculate average
+      function calculateAverage(marks) {
+        let sum = 0;
+
+        for (let i = 0; i < marks.length; i++) {
+          sum += marks[i];
+        }
+
+        return sum / marks.length;
+      }
+
+      // Display student details and average
+      students.forEach(function (student) {
+        let avg = calculateAverage(student.marks);
+
+        document.write("Name: " + student.name + "<br>");
+        document.write("Marks: " + student.marks.join(", ") + "<br>");
+        document.write("Average: " + avg + "<br><br>");
+      });
+    </script>
+  </body>
+</html>

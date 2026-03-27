@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Responsive Hero Page</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px;
+        background-color: #f4f4f4;
+      }
+
+      .hero-text {
+        max-width: 500px;
+      }
+
+      .hero-text h1 {
+        font-size: 40px;
+        color: #333;
+      }
+
+      .hero-text p {
+        font-size: 18px;
+      }
+
+      .hero-text button {
+        padding: 10px 20px;
+        background-color: blue;
+        color: white;
+        border: none;
+        margin-top: 10px;
+      }
+
+      .hero img {
+        width: 400px;
+      }
+
+      /* Responsive for Mobile */
+      @media (max-width: 768px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .hero img {
+          width: 250px;
+          margin-top: 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Welcome to My Website</h1>
+        <p>This is a responsive hero section built using Flexbox.</p>
+        <button>Learn More</button>
+      </div>
+
+      <img src="https://via.placeholder.com/400" alt="Hero Image" />
+    </div>
+  </body>
+</html>
